@@ -150,7 +150,7 @@ RoboNaldo 使用分阶段课程训练。每个阶段都从上一阶段 checkpoin
 | Stage 1b，可选 | mixed-terrain tracking 鲁棒性微调 | `right_kick/tracking_mixed_params.yaml` |
 | Stage 2a | 小范围静态球适应 | `right_kick/task_params_1.yaml` |
 | Stage 2b | 更大范围的静止球射门 | `right_kick/task_params_2.yaml` |
-| Stage 3 | 动态来球射门，包含 jump trigger / adaptive sampling | `right_kick/task_params_3.yaml` |
+| Stage 3（Tentative） | 动态来球射门，包含 jump trigger / adaptive sampling | `right_kick/task_params_3.yaml` |
 
 训练时直接使用 `scripts/rsl_rl/train.py`：
 
@@ -186,7 +186,9 @@ python scripts/rsl_rl/train.py \
 
 论文风格的 body-frame observation 设置请使用 `Tracking-Body-Frame-Flat-G1-v0` registry；external-mocap 风格的 global observation 设置请使用 `Tracking-Flat-G1-v0`。
 
-### Multi-mode Stage 3 射门
+### Multi-mode Stage 3 射门（Tentative）
+
+> 我们将在 2026 年 12 月 21 日前更新 Stage 3 训练代码。
 
 仓库还提供开发分支中的 multi-mode Stage 3 射门方案。它在同一个策略中结合动作跟踪和 locomotion command，并使用 planner 专用的动态来球 preset：
 

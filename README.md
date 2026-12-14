@@ -168,7 +168,7 @@ RoboNaldo uses a staged curriculum. Continue each stage from the previous stage 
 | Stage 1b, optional | Mixed-terrain tracking robustness fine-tune | `right_kick/tracking_mixed_params.yaml` |
 | Stage 2a | Small-range static-ball adaptation | `right_kick/task_params_1.yaml` |
 | Stage 2b | Wider stationary-ball shooting | `right_kick/task_params_2.yaml` |
-| Stage 3 | Dynamic incoming-ball shooting with jump trigger/adaptive sampling | `right_kick/task_params_3.yaml` |
+| Stage 3 (Tentative) | Dynamic incoming-ball shooting with jump trigger/adaptive sampling | `right_kick/task_params_3.yaml` |
 
 For training, use `scripts/rsl_rl/train.py` directly:
 
@@ -206,7 +206,9 @@ python scripts/rsl_rl/train.py \
 Use `Tracking-Body-Frame-Flat-G1-v0` registry for the paper-style body-frame observation
 setup and `Tracking-Flat-G1-v0` for external-mocap-style global observation setup.
 
-### Multi-mode Stage 3 shooting
+### Multi-mode Stage 3 shooting (Tentative)
+
+> We will update the Stage 3 training code before December 21, 2026.
 
 The repository also includes the multi-mode stage-3 shooting solution from the
 development branch. It combines motion tracking and locomotion commands in one
